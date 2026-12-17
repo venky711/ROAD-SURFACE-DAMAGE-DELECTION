@@ -1,0 +1,12 @@
+# Ultralytics YOLO Dataset Configuration for RDD2022
+path: ../dataset/yolo_rdd2022
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names:
+  0: D00
+  1: D10
+  2: D20
+  3: D40

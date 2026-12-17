@@ -1,0 +1,12 @@
+{
+  "source_repo": "https://github.com/oracl4/RoadDamageDetection/raw/main/models/YOLOv8_Small_RDD.pt",
+  "weights_file": "road_damage_yolov8.pt",
+  "downloaded_at": "2026-12-16T16:32:14.958774+00:00",
+  "classes": {
+    "0": "Longitudinal Crack",
+    "1": "Transverse Crack",
+    "2": "Alligator Crack",
+    "3": "Potholes"
+  },
+  "note": "Run training/evaluate.py against your RDD2022 test split to populate benchmark precision/recall/mAP."
+}

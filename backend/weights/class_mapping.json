@@ -1,0 +1,38 @@
+{
+  "canonical_classes": [
+    "Pothole",
+    "Longitudinal crack",
+    "Transverse crack",
+    "Alligator crack",
+    "Surface deterioration"
+  ],
+  "mappings": {
+    "d00": "Longitudinal crack",
+    "d01": "Longitudinal crack",
+    "d10": "Transverse crack",
+    "d11": "Transverse crack",
+    "d20": "Alligator crack",
+    "d40": "Pothole",
+    "d43": "Surface deterioration",
+    "d44": "Surface deterioration",
+    "d50": "Surface deterioration",
+    "pothole": "Pothole",
+    "potholes": "Pothole",
+    "longitudinal crack": "Longitudinal crack",
+    "longitudinal_crack": "Longitudinal crack",
+    "transverse crack": "Transverse crack",
+    "transverse_crack": "Transverse crack",
+    "alligator crack": "Alligator crack",
+    "alligator_crack": "Alligator crack",
+    "crocodile crack": "Alligator crack",
+    "crack": "Surface deterioration",
+    "rutting": "Surface deterioration",
+    "ravelling": "Surface deterioration",
+    "spalling": "Surface deterioration",
+    "patch": "Surface deterioration",
+    "repair": "Surface deterioration",
+    "surface deterioration": "Surface deterioration",
+    "other": "Surface deterioration",
+    "other surface damage": "Surface deterioration"
+  }
+}

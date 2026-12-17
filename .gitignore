@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+.pytest_cache/
+*.db
+road-damage-analysis/
+
+# Backend runtime artifacts & database
+backend/*.db
+backend/*.sqlite3
+backend/runtime_settings.json
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/processed/*
+!backend/processed/.gitkeep
+backend/reports/*
+!backend/reports/.gitkeep
+backend/weights/*.pt
+backend/.ultralytics/
+training/runs/
+dataset/yolo_rdd2022/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & OS
+.env
+backend/.env
+.DS_Store
+Thumbs.db
